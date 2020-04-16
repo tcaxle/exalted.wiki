@@ -43,6 +43,7 @@ Here to help keep track of the madness that is the database and its relations...
 |              └─<= OwnershipCharmShape
 ├─── [ItemBase]
 |    ├─── [Item]
+|    |    ├─<= CharmEvocation
 |    |    └─<= OwnershipItem
 |    ├─── [ItemWeaponBase]
 |    |    ├─<= OwnershipItemWeapon
@@ -57,6 +58,7 @@ Here to help keep track of the madness that is the database and its relations...
 |    |    ├─── [CharmMartialArt]
 |    |    |    └─<= OwnershipCharmMartialArt
 |    |    ├─── [CharmEvocation]
+|    |    |    ├=>─ ItemBase
 |    |    |    └─<= OwnershipCharmEvocation
 |    |    ├─── [CharmSolar]
 |    |    |    └─<= OwnershipCharmSolar
